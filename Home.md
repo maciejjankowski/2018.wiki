@@ -5,3 +5,4 @@ Findings:
 * [AI DRUM MACHINE](https://codepen.io/teropa/full/JLjXGK/)
 * [arduino sample trigger](https://www.lookmumnocomputer.com/projects/#/big-button/)
 * [facebook out out](https://m.imore.com/how-opt-out-facebook-data-sharing)
+* [[AI Music]]
