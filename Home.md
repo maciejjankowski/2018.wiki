@@ -7,3 +7,5 @@ Findings:
 * [facebook out out](https://m.imore.com/how-opt-out-facebook-data-sharing)
 * [[AI Music]]
 * [[AI]]
+http://roughjs.com/
+http://voidcanvas.com/javascript-performant-coding-tips/
