@@ -1,3 +1,5 @@
+[Pitch detection](https://webaudiodemos.appspot.com/pitchdetect/)
+
 NERF & Launchpad shooting range
 
 Face detection:
