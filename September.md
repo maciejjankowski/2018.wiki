@@ -1,5 +1,7 @@
 [Pitch detection](https://webaudiodemos.appspot.com/pitchdetect/) - getuserMedia should be [fixed](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)
 
+[web audio daw](https://github.com/rserota/wad)
+
 
 NERF & Launchpad shooting range
 
