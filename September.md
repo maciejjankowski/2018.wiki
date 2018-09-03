@@ -1,3 +1,5 @@
+NERF & Launchpad shooting range
+
 Face detection:
 * https://github.com/auduno/headtrackr
 * https://github.com/auduno/clmtrackr **BEST**
