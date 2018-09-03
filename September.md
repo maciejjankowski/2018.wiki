@@ -1,3 +1,10 @@
+# Teachings
+* [visual javascript explanations](https://github.com/hex13/javascript-visual-explanations)
+
+
+## other stufs
+
+
 [Pitch detection](https://webaudiodemos.appspot.com/pitchdetect/) - getuserMedia should be [fixed](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)
 
 [web audio daw](https://github.com/rserota/wad)
