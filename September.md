@@ -1,5 +1,6 @@
 # Teachings
 * [visual javascript explanations](https://github.com/hex13/javascript-visual-explanations)
+* [[Music playground]]
 
 
 ## other stufs
