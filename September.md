@@ -1,3 +1,12 @@
+Face detection:
+* https://github.com/auduno/headtrackr
+* https://github.com/auduno/clmtrackr **BEST**
+* https://trackingjs.com
+* https://blog.beautifulinteractions.com/face-detection-and-recognition-with-javascript-9e0b51b1c012
+* https://ourcodeworld.com/articles/read/151/top-5-best-face-tracking-and-recognition-related-javascript-libraries
+* https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07
+
+
 Raspberry pi motion detection, camera stream
 
 * https://www.raspberrypi.org/forums/viewtopic.php?t=173939
