@@ -4,3 +4,9 @@ Raspberry pi motion detection, camera stream
 * https://github.com/mpromonet/v4l2rtspserver
 * http://www.linux-projects.org/uv4l/installation/
 * https://www.instructables.com/id/Raspberry-Pi-Motion-Detection-Security-Camera/
+* https://github.com/Motion-Project/motion
+* https://www.bouvet.no/bouvet-deler/utbrudd/building-a-motion-activated-security-camera-with-the-raspberry-pi-zero
+
+RaspberryPi airplay:
+* https://thepi.io/how-to-set-up-a-raspberry-pi-airplay-receiver/
+* https://github.com/mikebrady/shairport-sync
