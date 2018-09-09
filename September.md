@@ -2,7 +2,7 @@
 * [visual javascript explanations](https://github.com/hex13/javascript-visual-explanations)
 * [[Music playground]]
 * [[Launchpad experiments]]
-
+* [js resources ](https://news.ycombinator.com/item?id=17940383)
 
 ## other stufs
 
