@@ -3,6 +3,7 @@
 * [[Music playground]]
 * [[Launchpad experiments]]
 * [js resources ](https://news.ycombinator.com/item?id=17940383)
+* [[Discord lunch bot]]
 
 ## other stufs
 
