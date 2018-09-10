@@ -1,0 +1,1 @@
+Here is an idea to bring ESP-based warning lights and giant push buttons together with discord to notify about incoming [lunch people](https://en.wikipedia.org/wiki/Dabbawala)
