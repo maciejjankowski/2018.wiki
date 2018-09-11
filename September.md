@@ -4,6 +4,8 @@
 * [[Launchpad experiments]]
 * [js resources ](https://news.ycombinator.com/item?id=17940383)
 * [[Discord lunch bot]]
+* [git exercises](https://gitexercises.fracz.com)
+* [model?](https://blog.acolyer.org/2018/01/12/one-model-to-learn-them-all/)
 
 ## other stufs
 [mental models](http://www.defmacro.org/2016/12/22/models.html)
