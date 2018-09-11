@@ -6,6 +6,7 @@
 * [[Discord lunch bot]]
 
 ## other stufs
+[mental models](http://www.defmacro.org/2016/12/22/models.html)
 
 [Pitch detection](https://webaudiodemos.appspot.com/pitchdetect/) - getuserMedia should be [fixed](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)
 
