@@ -11,6 +11,8 @@
 
 [web audio daw](https://github.com/rserota/wad)
 
+* [JS macros](https://jlongster.com/Stop-Writing-JavaScript-Compilers--Make-Macros-Instead)
+
 Face detection:
 * https://github.com/auduno/headtrackr
 * https://github.com/auduno/clmtrackr **BEST**
