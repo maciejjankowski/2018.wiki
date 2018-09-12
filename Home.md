@@ -1,4 +1,7 @@
 Welcome to the 2018 wiki!
+Recents
+[[How to AJAX]]
+
 [[Books]]
 # [[September]]
 # [[August]]
