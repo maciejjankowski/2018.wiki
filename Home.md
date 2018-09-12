@@ -1,5 +1,5 @@
 Welcome to the 2018 wiki!
-Recents
+### Recents
 [[How to AJAX]]
 
 [[Books]]
