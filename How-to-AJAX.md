@@ -9,7 +9,7 @@
 
 # AJAX moje życie
 
-**AJAX** jest zbiorczą nazwą mechanizmu komunikowania się z serwerem aplikacji za pomocą Javascriptu, bez konieczności przeładowania całej strony [wikipedia](https://pl.wikipedia.org/wiki/AJAX)
+**AJAX** jest zbiorczą nazwą mechanizmu komunikowania się z serwerem aplikacji za pomocą Javascriptu, bez konieczności przeładowania całej strony [wikipedia](https://pl.wikipedia.org/wiki/AJAX).
 
 ## Przykładowy przebieg komunikacji
 1. Strona ładuje tabelę z danymi
@@ -23,17 +23,17 @@
 var request = new XMLHttpRequest();
 request.open('GET', '/my/url', true);
 
-request.onload = function() {
+request.onload = function _ajaxOnLoadCallback() {
   if (request.status >= 200 && request.status < 400) {
     // Success!
     var resp = request.responseText;
+	console.log("received text", resp)
   } else {
     // We reached our target server, but it returned an error
-
   }
 };
 
-request.onerror = function() {
+request.onerror = function _ajaxOnErrorCallback() {
   console.log('ALWAYS WRITE ERROR HANDLING!');
 };
 
@@ -80,7 +80,7 @@ Accept-content-type:
 
 
 ## UWAGI
-Jeśli łączysz się z hostem innym niż obecny lub używasz innego portu, np. próbujesz ze strony google.com dostać się na onet.pl to przeglądarka zablokuje takie połączenie ze względów bezpieczeństwa. Aby przeglądarka umożliwiła połączenie, serwer docelowy musi zwrócić odpowiednie nagłówki CORS, zazwyczaj jest to:
+Jeśli łączysz się z hostem innym niż obecny lub używasz innego portu, np. próbujesz ze strony google.com dostać się na onet.pl to przeglądarka zablokuje takie połączenie ze względów bezpieczeństwa. Aby przeglądarka umożliwiła połączenie, serwer docelowy musi zwrócić odpowiednie nagłówki [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS), zazwyczaj jest to:
 
 ````
 Access-Control-Allow-Origin: https://amazing.site
@@ -93,6 +93,8 @@ Access-Control-Allow-Origin: https://amazing.site
 * Promises
 
 ### Fetch API
+[Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) jest nowocześniejszym podejściem do AJAXa, które zwraca [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) (warto poczytać [dlaczego używanie promise jest lepsze](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises#Chaining) od callbacków).
+
 ````javascript
 fetch('http://example.com/movies.json')
   .then(function(response) {
@@ -102,11 +104,34 @@ fetch('http://example.com/movies.json')
     console.log(JSON.stringify(myJson));
   });
 `````
-It is worth noting that fetch does not send cookies by default, so if you rely on cookie-based authentication / session control, you must provide extra options to the fetch request.
-i.e. 
+It is worth noting that fetch or XHR does not send cookies by default, so if you rely on cookie-based authentication / session control, you must provide extra options to your request.
+Na [MDN](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials) znajdziesz więcej informacji.
+
+Fetch posiada całkiem pokaźną listę opcji:
 ````javascript
-https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials
+postData(`http://example.com/answer`, {answer: 42})
+  .then(data => console.log(JSON.stringify(data))) // JSON-string from `response.json()` call
+  .catch(error => console.error(error));
+
+function postData(url = ``, data = {}) {
+  // Default options are marked with *
+    return fetch(url, {
+        method: "POST", // *GET, POST, PUT, DELETE, etc.
+        mode: "cors", // no-cors, cors, *same-origin
+        cache: "no-cache", // *default, no-cache, reload, force-cache, only-if-cached
+        credentials: "same-origin", // include, same-origin, *omit
+        headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            // "Content-Type": "application/x-www-form-urlencoded",
+        },
+        redirect: "follow", // manual, *follow, error
+        referrer: "no-referrer", // no-referrer, *client
+        body: JSON.stringify(data), // body data type must match "Content-Type" header
+    })
+    .then(response => response.json()); // parses response to JSON
+}
 ````
+
 
 
 ### Przykłady kodu znajdziesz
