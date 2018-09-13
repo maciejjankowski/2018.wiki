@@ -104,10 +104,13 @@ fetch('http://example.com/movies.json')
     console.log(JSON.stringify(myJson));
   });
 `````
-It is worth noting that fetch or XHR does not send cookies by default, so if you rely on cookie-based authentication / session control, you must provide extra options to your request.
-Na [MDN](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials) znajdziesz więcej informacji.
 
-Fetch posiada całkiem pokaźną listę opcji:
+W przypadku wysyłania zapytań pod inne domeny niż ta na której znajduje się skrypt należy liczyć się z tym, że mogą nam zginąć ciastka, więc jeśli używamy ich do trzymania sesji, to musimy dodać specjalne nagłówki do zapytania, szczegóły w MDN:
+
+* [dla fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#Supplying_request_options)
+* [dla XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials)
+
+Jak widać fetch posiada całkiem pokaźną listę opcji. Warto je sprawdzić:
 ````javascript
 postData(`http://example.com/answer`, {answer: 42})
   .then(data => console.log(JSON.stringify(data))) // JSON-string from `response.json()` call
@@ -131,8 +134,6 @@ function postData(url = ``, data = {}) {
     .then(response => response.json()); // parses response to JSON
 }
 ````
-
-
 
 ### Przykłady kodu znajdziesz
 w gistach, jsbin, codepen, albo otwórz konsolę i wklej to
