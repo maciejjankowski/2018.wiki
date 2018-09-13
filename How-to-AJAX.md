@@ -16,8 +16,9 @@
 2. Po kliknięciu przycisku "pokaż więcej" do serwera zostaje przesłane żądanie GET zwracające kolejne rekordy w formacie JSON
 3. Po otrzymaniu odpowiedzi z rekordami z serwera (zazwyczaj w formacie JSON lub XML) rekordy są dodawane do istniejącej tabeli 
 
+## Podstawowe użycie
 
-## GET
+### GET
 
 ````javascript
 var request = new XMLHttpRequest();
@@ -41,7 +42,7 @@ request.send();
 ````
 
 
-## POST
+### POST
 ````javascript
 var request = new XMLHttpRequest();
 request.open('POST', '/my/url', true);
@@ -49,8 +50,8 @@ request.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded; cha
 request.send(data);
 ````
 
-## JSON
-Dane przesyłane i odbierane można zapisać ([serializować](https://developer.mozilla.org/en-US/docs/Glossary/Serialization)) na kilka sposobów, np. urlencode, JSON.
+### Co z tym JSONem
+W HTTP dane przesyłane i odbierane są zwykłym tekstem, więc jeśli mamy jakąś bardziej skomplikowaną strukturę danych (np. słownik) to musimy ją jakoś zamienić ([zserializować](https://developer.mozilla.org/en-US/docs/Glossary/Serialization)) na zwykły tekst. Można to zrobić na kilka sposobów, np. urlencode, JSON.
 
 JSON:
 ````
