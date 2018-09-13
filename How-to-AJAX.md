@@ -4,6 +4,12 @@
 3. Kiedy używać, na co uważać
 4. Obsługa błędów
 
+---
+
+## Jak korzystać z tego tutka
+   * odpal konsolę Javascriptu w [Firefox](https://developer.mozilla.org/pl/docs/Narzędzia/Debugger) | [Chrome](https://developers.google.com/web/tools/chrome-devtools/)
+   * przeklej kawałek kodu i sprawdź jak działa
+   * pobaw się, poeksperymentuj
 
 ---
 
