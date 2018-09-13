@@ -50,7 +50,7 @@ request.send(data);
 ````
 
 ## JSON
-Dane przesyłane i odbierane można zapisać ([serializować](/#)) na kilka sposobów, np. urlencode, JSON.
+Dane przesyłane i odbierane można zapisać ([serializować](https://developer.mozilla.org/en-US/docs/Glossary/Serialization)) na kilka sposobów, np. urlencode, JSON.
 
 JSON:
 ````
