@@ -1,12 +1,4 @@
-# Scenarium
-1. cześć tu Maciej, jestem mentorem w Codecool i opowiem Wam dziś o AJAXie, czyli o tym jak pobierać dane z serwera w tle, nie odświeżając strony
-2. Czym jest AJAX, skąd ta nazwa, jak działa mechanizm
-3. Kiedy używać, na co uważać
-4. Obsługa błędów
-
----
-
-## Jak korzystać z tego tutka
+## Jak korzystać z tego rozdziału
    * odpal konsolę Javascriptu w [Firefox](https://developer.mozilla.org/pl/docs/Narzędzia/Debugger) | [Chrome](https://developers.google.com/web/tools/chrome-devtools/)
    * przeklej kawałek kodu i sprawdź jak działa
    * pobaw się, poeksperymentuj
@@ -142,5 +134,4 @@ function postData(url = ``, data = {}) {
 }
 ````
 
-### Przykłady kodu znajdziesz
-w gistach, jsbin, codepen, albo otwórz konsolę i wklej to
+### Otwórz konsolę i pobaw się kodem powyżej
