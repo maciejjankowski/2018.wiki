@@ -135,3 +135,16 @@ function postData(url = ``, data = {}) {
 ````
 
 ### Otwórz konsolę i pobaw się kodem powyżej
+
+### BONUS: Jak to połączyć z tabelą danych?
+
+Załóżmy, że na backendzie, z poziomu Pythona czy innego node.js generujesz sobie tabelę i chcesz podpiąć do każdego wiersza przycisk wykonujący jakąś akcję AJAXem... Najczęstszą zagwozdką jest jak odpalić funkcję w backenedzie. Np. tak:
+````html
+<tr>
+  <td>{{wiersz.id}}</td>
+  <td>{{wiersz.nazwa}}</td>
+  <td>{{wiersz.opis}}</td>
+  <td><button onclick="ajaxDelete( {{wiersz.id}} )">x</button></td>
+</tr>
+````
+
