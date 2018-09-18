@@ -148,7 +148,7 @@ Załóżmy, że na backendzie, z poziomu Pythona czy innego node.js generujesz s
 </tr>
 ````
 
-A jeśli podpinasz handlery używając `addEventListener` to możesz spróbować tak:
+A jeśli podpinasz handlery używając `addEventListener` to możesz użyć dataset, by podpiąć id do klikanego przycisku, a potem odczytać to id w obsłudze zdarzenia.
 ````html
 <tr>
   <td>{{wiersz.id}}</td>
