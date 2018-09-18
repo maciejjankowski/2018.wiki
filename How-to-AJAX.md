@@ -148,3 +148,24 @@ Załóżmy, że na backendzie, z poziomu Pythona czy innego node.js generujesz s
 </tr>
 ````
 
+A jeśli podpinasz handlery używając `addEventListener` to możesz spróbować tak:
+````html
+<tr>
+  <td>{{wiersz.id}}</td>
+  <td>{{wiersz.nazwa}}</td>
+  <td>{{wiersz.opis}}</td>
+  <td><button data-id="{{wiersz.id}}" class="row-delete-button">x</button></td>
+</tr>
+````
+
+````javascript
+const deleteButtons = document.querySelectorAll(".row-delete-button");
+for (let button of deleteButtons){
+  button.addEventListener("click", handleDeleteClick);
+}
+
+function handleDeleteClick(e){
+  console.log("about to delete:", e.target.dataset.id);
+  ajax.delete(`http://url.to/${e.target.dataset.id}`)
+}
+````
