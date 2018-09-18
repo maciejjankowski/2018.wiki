@@ -1,4 +1,5 @@
 # Teachings
+* [modern javascript explainer](https://javascript.info/bubbling-and-capturing)
 * [visual javascript explanations](https://github.com/hex13/javascript-visual-explanations)
 * [[Music playground]]
 * [[Launchpad experiments]]
