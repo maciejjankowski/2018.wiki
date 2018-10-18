@@ -5,7 +5,8 @@
 * [Single File Components](https://vuejs.org/v2/guide/single-file-components.html)
 * [vue-loader](https://vue-loader.vuejs.org/#what-is-vue-loader)
 * [vue-simple-todo-app](https://codesandbox.io/s/o29j95wx9)
-
-
+* [Build full stack web apps with MEVN Stack [Part 1/2]](https://medium.com/@anaida07/mevn-stack-application-part-1-3a27b61dcae0)
+* [Build full stack web apps with MEVN Stack [Part 2/2]](https://medium.com/@anaida07/mevn-stack-application-part-2-2-9ebcf8a22753)
+* [How I went from newbie to Software Engineer in 9 months while working full time](https://medium.freecodecamp.org/how-i-went-from-newbie-to-software-engineer-in-9-months-while-working-full-time-460bd8485847)
 
 * [How you can change the world by learning Data Structures and Algorithms](https://adrianmejia.com/blog/2018/04/04/how-you-can-change-the-world-learning-data-structures-algorithms-free-online-course-tutorial/#.W8dYeheQiu0.hackernews)
