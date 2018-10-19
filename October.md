@@ -1,3 +1,6 @@
+* []()
+
+* [How to Get Things Done When You Don't Feel Like It](https://queue.acm.org/detail.cfm?id=3280677)
 * [.NET learning](https://www.microsoft.com/net/learn/dotnet/hello-world-tutorial#keep-learning)
 * [CS50](https://cs50.harvard.edu/2018/fall/)
 * [IPFS HLS converter](https://ipfs-converter.com/)
