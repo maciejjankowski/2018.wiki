@@ -1,3 +1,4 @@
+* [CS50](https://cs50.harvard.edu/2018/fall/)
 * [IPFS HLS converter](https://ipfs-converter.com/)
 * [Webpack course](https://wanago.io/2018/07/16/webpack-4-course-part-one-entry-output-and-es6-modules/)
 * [Dynamic & Async Components](https://vuejs.org/v2/guide/components-dynamic-async.html)
