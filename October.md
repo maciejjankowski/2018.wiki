@@ -1,4 +1,8 @@
 * []()
+* Emscriptem
+  * [sdk download](https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html#sdk-download-and-install)
+  * [OSX specific](https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html#platform-notes-installation-instructions-sdk)
+
 
 * [How to Get Things Done When You Don't Feel Like It](https://queue.acm.org/detail.cfm?id=3280677)
 * [.NET learning](https://www.microsoft.com/net/learn/dotnet/hello-world-tutorial#keep-learning)
