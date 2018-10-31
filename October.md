@@ -1,4 +1,13 @@
+# AI music @ google
 * [piano genie](https://tensorflow.github.io/magenta-demos/piano-genie/)
+* [wavenet](https://deepmind.com/blog/wavenet-generative-model-raw-audio/)
+* [magenta](https://magenta.tensorflow.org/) [magentaJS](https://github.com/tensorflow/magenta-js/tree/master/music)
+* [nsynth](https://magenta.tensorflow.org/nsynth)
+* [nsynth soundmaker](https://experiments.withgoogle.com/sound-maker)
+* [musicVAE](https://magenta.tensorflow.org/music-vae)
+* []()
+* [next frame prediction](https://github.com/tensorflow/magenta/blob/master/magenta/video/next_frame_prediction_pix2pix/README.md)
+
 * [M1$](https://www.forbes.com/sites/elainepofeldt/2017/05/27/how-to-find-your-million-dollar-business-idea-by-tapping-new-census-data/#443bfc7143d9)
 * Emscriptem
   * [sdk download](https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html#sdk-download-and-install)
