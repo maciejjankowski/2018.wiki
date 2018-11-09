@@ -5,3 +5,5 @@
 * [more track person stuff](https://medium.com/@madhawavidanapathirana/https-medium-com-madhawavidanapathirana-real-time-human-detection-in-computer-vision-part-1-2acb851f4e55)
 
 phrases: *pedestrian detection* *limb detection* *pedestrian counter*
+
+* [DMX software](https://www.qlcplus.org/downloads.html)
