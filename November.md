@@ -9,3 +9,5 @@ phrases: *pedestrian detection* *limb detection* *pedestrian counter*
 * [DMX software](https://www.qlcplus.org/downloads.html)
 
 * [XSS scanning tool](https://github.com/s0md3v/XSStrike)
+* [landing pages inspirations](https://www.cortes.design/post/best-saas-landing-page-examples-inspiration)
+* [debug node in vscode](https://itnext.io/the-absolute-easiest-way-to-debug-node-js-with-vscode-2e02ef5b1bad)
