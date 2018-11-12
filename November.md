@@ -7,3 +7,5 @@
 phrases: *pedestrian detection* *limb detection* *pedestrian counter*
 
 * [DMX software](https://www.qlcplus.org/downloads.html)
+
+* [XSS scanning tool](https://github.com/s0md3v/XSStrike)
