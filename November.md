@@ -9,6 +9,13 @@
 * [Gluon CV framework](https://github.com/dmlc/gluon-cv)
 * [opencv for python developers course](https://www.linkedin.com/learning/opencv-for-python-developers)
 
+# assembly
+* [inline asm](http://www.nongnu.org/avr-libc/user-manual/inline_asm.html)
+* [yasp](http://demo.yasp.me/)
+* [online asm](https://hackaday.com/2014/03/23/learning-assembly-with-a-web-based-assembler/)
+* [avr sim tut](http://www.avr-asm-tutorial.net/avr_sim/index_en.html)
+* []()
+
 phrases: *pedestrian detection* *limb detection* *pedestrian counter*
 
 * [DMX software](https://www.qlcplus.org/downloads.html)
