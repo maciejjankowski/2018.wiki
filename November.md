@@ -1,3 +1,4 @@
+* [React roadmap](https://github.com/adam-golab/react-developer-roadmap)
 * [deep work, deep learning](https://azeria-labs.com/the-importance-of-deep-work-the-30-hour-method-for-learning-a-new-skill/)
 
 * [Eventide presets](https://www.eventideaudio.com/community/forum/stompboxes/pitchfactor-preset-programming-other-effects)
