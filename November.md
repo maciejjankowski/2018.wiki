@@ -1,3 +1,4 @@
+* [guacamole html5 remote desktop](http://guacamole.apache.org/)
 * [python patterns](https://python-patterns.guide/)
 * [Road to learn React](https://roadtoreact.com/course-details?courseId=THE_ROAD_TO_LEARN_REACT)
 * [React roadmap](https://github.com/adam-golab/react-developer-roadmap)
