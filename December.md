@@ -1,1 +1,1 @@
-* [[Preparing for JavaScript interview]] 
+* [[Preparing for JavaScript interview questions]] 
