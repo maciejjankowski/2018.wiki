@@ -1,4 +1,16 @@
 * [glitche tools](https://github.com/GlitchTools)
+* [glitch art examples](http://www.kimri.org/blog/?tag=glitch-art)
+* [glitchnet resources](http://www.glitchet.com/resources)
+* [glitchpak](https://vimeo.com/238761311)
+* [remixvideo pro](http://www.mixvibes.com/remixvideo-demo-download/)
+* [resolume](https://resolume.com/shop/)
+* [open frameworks](https://openframeworks.cc/)
+* [vvvv](https://vvvv.org/documentation/licensing)
+* [nodebox](https://www.nodebox.net/)
+* [freior](https://www.dyne.org/software/frei0r/)
+* [processing glitch example](https://www.openprocessing.org/sketch/87338/)
+* [datamoshing processing](http://datamoshing.com/tag/processing/)
+* [glitches](http://danieltemkin.com/Tutorials)
 * [[Preparing for JavaScript interview questions]] 
 * [nest.js - framework for Javascript](http://nestjs.com)
 * [jq](https://genius.engineering/faster-and-simpler-with-the-command-line-deep-comparing-two-5gb-json-files-3x-faster-by-ditching-the-code/) - cool tool for json manipulation in command line
