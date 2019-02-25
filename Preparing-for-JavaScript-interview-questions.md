@@ -13,3 +13,5 @@
 
   
 2. [Soft skills essentials](https://codecool.gitlab.io/codecool-curriculum/krk-advanced/#/../competencies/javascript/react/running-first-react-app-locally)
+
+3. [Flashcards.js](https://flashcardsjs.com/#what-get) - karty do interview
