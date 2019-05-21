@@ -1,4 +1,6 @@
-Welcome to the 2018 wiki!
+# Welcome to the 2018 wiki!
+
+## [2019](https://github.com/maciejjankowski/2019/wiki/)
 ### Recents
 [[How to AJAX]]
 
