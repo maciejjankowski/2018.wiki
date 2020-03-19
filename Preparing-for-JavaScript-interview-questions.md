@@ -11,7 +11,5 @@
   * https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
   * [optional](https://github.com/ganqqwerty/123-Essential-JavaScript-Interview-Questions)
 
-  
-2. [Soft skills essentials](https://codecool.gitlab.io/codecool-curriculum/krk-advanced/#/../competencies/javascript/react/running-first-react-app-locally)
 
-3. [Flashcards.js](https://flashcardsjs.com/#what-get) - karty do interview
+2. [Flashcards.js](https://flashcardsjs.com/#what-get) - karty do interview
