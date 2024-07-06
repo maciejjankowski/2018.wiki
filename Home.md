@@ -5,15 +5,6 @@
 [[How to AJAX]]
 
 [[Books]]
-# [[December]]
-# [[November]]
-# [[October]]
-# [[September]]
-# [[August]]
-# [[July]]
-# [[June]]
-# [[March]]
-# [[April]]
 
 Findings:
 * [AI DRUM MACHINE](https://codepen.io/teropa/full/JLjXGK/)
