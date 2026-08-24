@@ -1,6 +1,6 @@
 # All years - 2018 to 2026
 
-4167 links across nine wikis. This page is the same in every year's wiki, so any topic can be picked up from any year.
+4169 links across nine wikis. This page is the same in every year's wiki, so any topic can be picked up from any year.
 
 ## Years
 
@@ -14,7 +14,7 @@
 | [2023](https://github.com/maciejjankowski/2023/wiki) | 140 | 13 | [Best-Of](https://github.com/maciejjankowski/2023/wiki/Best-Of) | [by tag](https://github.com/maciejjankowski/2023/wiki/Index-by-Tag) |
 | [2024](https://github.com/maciejjankowski/2024/wiki) | 258 | 22 | [Best-Of](https://github.com/maciejjankowski/2024/wiki/Best-Of) | [by tag](https://github.com/maciejjankowski/2024/wiki/Index-by-Tag) |
 | [2025](https://github.com/maciejjankowski/2025/wiki) | 444 | 48 | [Best-Of](https://github.com/maciejjankowski/2025/wiki/Best-Of) | [by tag](https://github.com/maciejjankowski/2025/wiki/Index-by-Tag) |
-| [2026](https://github.com/maciejjankowski/2026/wiki) | 209 | 39 | [Best-Of](https://github.com/maciejjankowski/2026/wiki/Best-Of) | [by tag](https://github.com/maciejjankowski/2026/wiki/Index-by-Tag) |
+| [2026](https://github.com/maciejjankowski/2026/wiki) | 211 | 39 | [Best-Of](https://github.com/maciejjankowski/2026/wiki/Best-Of) | [by tag](https://github.com/maciejjankowski/2026/wiki/Index-by-Tag) |
 
 ## Topics that span years
 
@@ -153,4 +153,4 @@ Each tag links into the tag index of every year that carries it.
 * [2023 - 24 picks](https://github.com/maciejjankowski/2023/wiki/For-Maciek)
 * [2024 - 72 picks](https://github.com/maciejjankowski/2024/wiki/For-Maciek)
 * [2025 - 107 picks](https://github.com/maciejjankowski/2025/wiki/For-Maciek)
-* [2026 - 42 picks](https://github.com/maciejjankowski/2026/wiki/For-Maciek)
+* [2026 - 44 picks](https://github.com/maciejjankowski/2026/wiki/For-Maciek)
