@@ -1,5 +1,5 @@
 ## Jak korzystać z tego rozdziału
-   * odpal konsolę Javascriptu w [Firefox](https://developer.mozilla.org/pl/docs/Narzędzia/Debugger) | [Chrome](https://developers.google.com/web/tools/chrome-devtools/)
+* **D** [Firefox Debugger](https://developer.mozilla.org/pl/docs/Narzędzia/Debugger) - (unverified - page not reachable)  · [#firefox](Index-by-Tag#firefox) [#debugging](Index-by-Tag#debugging)
    * przeklej kawałek kodu i sprawdź jak działa
    * pobaw się, poeksperymentuj
 
@@ -7,7 +7,7 @@
 
 # AJAX moje życie
 
-**AJAX** jest zbiorczą nazwą mechanizmu komunikowania się z serwerem aplikacji za pomocą Javascriptu, bez konieczności przeładowania całej strony [wikipedia](https://pl.wikipedia.org/wiki/AJAX).
+* **B** [AJAX](https://pl.wikipedia.org/wiki/AJAX) - Wikipedia overview of Asynchronous JavaScript and XML, a foundational web technique.  · [#ajax](Index-by-Tag#ajax) [#javascript](Index-by-Tag#javascript) [#web-tech](Index-by-Tag#web-tech)
 
 ## Przykładowy przebieg komunikacji
 1. Strona ładuje tabelę z danymi
@@ -107,7 +107,7 @@ fetch('http://example.com/movies.json')
 W przypadku wysyłania zapytań pod inne domeny niż ta na której znajduje się skrypt należy liczyć się z tym, że mogą nam zginąć ciastka, więc jeśli używamy ich do trzymania sesji, to musimy dodać specjalne nagłówki do zapytania, szczegóły w MDN:
 
 * [dla fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#Supplying_request_options)
-* [dla XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials)
+* **B** [XMLHttpRequest: withCredentials Property](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/withCredentials) - MDN reference for XMLHttpRequest.withCredentials, controlling cross-origin credential handling.  · [#xhr](Index-by-Tag#xhr) [#cors](Index-by-Tag#cors) [#http](Index-by-Tag#http)
 
 Jak widać fetch posiada całkiem pokaźną listę opcji. Warto je sprawdzić:
 ````javascript
@@ -169,3 +169,20 @@ function handleDeleteClick(e){
   ajax.delete(`http://url.to/${e.target.dataset.id}`)
 }
 ````
+
+## Also filed here
+
+* **B** [Serialization](https://developer.mozilla.org/en-US/docs/Glossary/Serialization) - MDN definition of serialization: converting objects and data for network transfer or storage.  · [#serialization](Index-by-Tag#serialization) [#data-format](Index-by-Tag#data-format)
+* **B** [Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) - MDN guide to using JavaScript's Fetch API for making HTTP requests and handling responses.  · [#fetch-api](Index-by-Tag#fetch-api) [#http](Index-by-Tag#http) [#javascript](Index-by-Tag#javascript)
+* **B** [Using Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) - MDN guide explaining promises and how they handle asynchronous operations in JavaScript.  · [#promises](Index-by-Tag#promises) [#async](Index-by-Tag#async) [#javascript](Index-by-Tag#javascript)
+* **B** [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) - HTTP mechanism allowing servers to permit cross-origin resource requests from browsers.  · [#cors](Index-by-Tag#cors) [#http](Index-by-Tag#http) [#web-api](Index-by-Tag#web-api)
+* **B** [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/) - Official guide to debugging and optimizing web applications using Chrome DevTools.  · [#chrome](Index-by-Tag#chrome) [#debugging](Index-by-Tag#debugging) [#devtools](Index-by-Tag#devtools)
+
+<!-- curator-nav -->
+
+---
+**Across all years**: [Highlights](https://github.com/maciejjankowski/2026/wiki/Highlights) · [Index-All-Years](Index-All-Years)
+
+**2018**: [Home](Home) · [Best-Of](Best-Of) · [By tag](Index-by-Tag) · [By category](Index-by-Category) · [For Maciek](For-Maciek) · [Dead links](Dead-Links) · [Noise](Noise)
+
+**Other years**: [2019](https://github.com/maciejjankowski/2019/wiki) · [2020](https://github.com/maciejjankowski/2020/wiki) · [2021](https://github.com/maciejjankowski/2021/wiki) · [2022](https://github.com/maciejjankowski/2022/wiki) · [2023](https://github.com/maciejjankowski/2023/wiki) · [2024](https://github.com/maciejjankowski/2024/wiki) · [2025](https://github.com/maciejjankowski/2025/wiki) · [2026](https://github.com/maciejjankowski/2026/wiki)
